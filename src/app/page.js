@@ -360,40 +360,47 @@ export default function Home() {
                                 Make Custom Order
                             </div>
                         </div>
-                        <div className="p-10">
-                            <CustomForm 
-                                pad={false}
-                                title={"Full name"} 
-                                placeholder={"John Doe..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Address"} 
-                                placeholder={"Enter your address..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Zip code"} 
-                                placeholder={"4020"}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Phone number"} 
-                                placeholder={"+437689..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Describe your order"} 
-                                placeholder={"Start typing..."}
-                                type={"text"}
-                                isTextArea={true}
-                            />
-                            <div className="flex pt-8">
-                                <button className='cursor-pointer text-sm w-full text-[#DCCFCE] rounded-xl font-semibold px-4 py-2.5 bg-[#776560]'>
-                                    Place order
-                                </button>
+                        <form>
+                            <div className="p-10">
+                                <CustomForm 
+                                    pad={false}
+                                    title={"Full name"} 
+                                    placeholder={"John Doe..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Address"} 
+                                    placeholder={"Enter your address..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Zip code"} 
+                                    placeholder={"4020"}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Phone number"} 
+                                    placeholder={"+437689..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Describe your order"} 
+                                    placeholder={"Start typing..."}
+                                    type={"text"}
+                                    isTextArea={true}
+                                    required={true}
+                                />
+                                <div className="flex pt-8">
+                                    <button type="submit" className='cursor-pointer text-sm w-full text-[#DCCFCE] rounded-xl font-semibold px-4 py-2.5 bg-[#776560]'>
+                                        Place order
+                                    </button>
+                                </div>
                             </div>
-                        </div>
+                        </form>
                     </div>
                     <div>
                         <div className="border-b border-[#EACDBE]">
@@ -401,40 +408,47 @@ export default function Home() {
                                 Contact Us
                             </div>
                         </div>
-                        <div className="p-10">
-                            <CustomForm 
-                                pad={false}
-                                title={"Full name"} 
-                                placeholder={"John Doe..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Address"} 
-                                placeholder={"Enter your address..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Zip code"} 
-                                placeholder={"4020"}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Phone number"} 
-                                placeholder={"+437689..."}
-                                type={"text"}
-                            />
-                            <CustomForm 
-                                title={"Describe your order"} 
-                                placeholder={"Start typing..."}
-                                type={"text"}
-                                isTextArea={true}
-                            />
-                            <div className="flex pt-8">
-                                <button className='cursor-pointer text-sm w-full text-[#DCCFCE] rounded-xl font-semibold px-4 py-2.5 bg-[#776560]'>
-                                    Place order
-                                </button>
+                        <form>
+                            <div className="p-10">
+                                <CustomForm 
+                                    pad={false}
+                                    title={"Full name"} 
+                                    placeholder={"John Doe..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Address"} 
+                                    placeholder={"Enter your address..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Type of event"} 
+                                    placeholder={"Birthday party..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Phone number"} 
+                                    placeholder={"+437689..."}
+                                    type={"text"}
+                                    required={true}
+                                />
+                                <CustomForm 
+                                    title={"Describe your event"} 
+                                    placeholder={"Start typing..."}
+                                    type={"text"}
+                                    isTextArea={true}
+                                    required={true}
+                                />
+                                <div className="flex pt-8">
+                                    <button type="submit" className='cursor-pointer text-sm w-full text-[#DCCFCE] rounded-xl font-semibold px-4 py-2.5 bg-[#776560]'>
+                                        Submit
+                                    </button>
+                                </div>
                             </div>
-                        </div>
+                        </form>
                     </div>
                 </div>
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 220"><path fill="#1E1E1E" fillOpacity="1" d="M0,160L80,170.7C160,181,320,203,480,186.7C640,171,800,117,960,96C1120,75,1280,85,1360,90.7L1440,96L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path></svg>

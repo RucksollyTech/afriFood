@@ -25,18 +25,22 @@ const Footer = () => {
                         />
                     </Link>
                     <div className="pt-10">
-                        <Link href={"/"} className='text-colors-100 font-semibold'>
+                        <Link href={"/"} className='text-colors-100 font-semibold hover:text-colors-500'>
                             About us
                         </Link>
-                        <div className='pt-3 text-colors-100 items-center font-semibold flex'>
-                            <Mail className='text-colors-100 w-5 mr-2'/>
-                            <a href="mailto:afriFoodos@contact.com">
+                        <div className='pt-3 group text-colors-100 items-center font-semibold flex'>
+                            <Mail className='text-colors-100 w-5 mr-2 group-hover:text-colors-500'/>
+                            <a href="mailto:afriFoodos@contact.com" className='group-hover:text-colors-500'>
                                 AfriFoodos@contact.com
                             </a>
                         </div>
                         <div className='flex gap-2 mt-5'>
-                            <Instagram className='text-colors-100'  />
-                            <Facebook className='text-colors-100'  />
+                            <a href="/">
+                                <Instagram className='text-colors-100 hover:text-colors-500'  />
+                            </a>
+                            <a href="/">
+                                <Facebook className='text-colors-100 hover:text-colors-500'  />
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -45,19 +49,19 @@ const Footer = () => {
                         Actions
                     </div>
                     <div className='flex flex-col gap-3'>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Make an order
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Light meals
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Book us for event
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Make custom request
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             View orders of the day
                         </Link>
                     </div>
@@ -67,13 +71,13 @@ const Footer = () => {
                         More
                     </div>
                     <div className='flex flex-col gap-3'>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Zobo
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Tiger nut drink
                         </Link>
-                        <Link href={"/"} className='text-[#DEAB99]'>
+                        <Link href={"/"} className='text-[#DEAB99] hover:text-colors-500'>
                             Spicy pomo
                         </Link>
                     </div>
